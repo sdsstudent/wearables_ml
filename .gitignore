@@ -1,0 +1,34 @@
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.DS_Store
+
+# Data and intermediate artefacts (paths anonymised in code)
+/path/to/data/
+prepared_data/
+oof_probs/
+cleanlab_flags/
+intervention/
+mamba_data/
+mamba_data_s/
+mamba_experiments_outputs/
+regression_results/
+logs/
+
+# Model weights / checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Large numerical caches
+*.npy
+*.npz
+*.pkl
+*.parquet
+*.feather
+
+# Local environments
+envs/
+.venv/
+*.egg-info/

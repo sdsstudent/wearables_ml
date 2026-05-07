@@ -1,0 +1,28 @@
+\begin{tabular}{llrrrrrr}
+\toprule
+ & & \multicolumn{3}{c}{Balanced acc.} & \multicolumn{3}{c}{Macro $F_1$} \\
+\cmidrule(lr){3-5} \cmidrule(lr){6-8}
+Clf & Arm & raw & +HMM & $\Delta$ (pp) & raw & +HMM & $\Delta$ (pp) \\
+\midrule
+RF & baseline & 0.721 & 0.809 & +8.85 & 0.706 & 0.807 & +10.10 \\
+RF & filter & 0.718 & 0.809 & +9.10 & 0.706 & 0.808 & +10.18 \\
+RF & reweight exp-30 & 0.721 & 0.808 & +8.75 & 0.707 & 0.806 & +9.97 \\
+RF & relabel consensus & 0.721 & 0.811 & +8.98 & 0.708 & 0.810 & +10.16 \\
+RF & relabel full & 0.717 & 0.811 & +9.39 & 0.698 & 0.805 & +10.71 \\
+\midrule
+XGB & baseline & 0.716 & 0.808 & +9.20 & 0.701 & 0.805 & +10.48 \\
+XGB & filter & 0.717 & 0.809 & +9.21 & 0.706 & 0.809 & +10.31 \\
+XGB & reweight exp-30 & 0.716 & 0.807 & +9.07 & 0.700 & 0.805 & +10.45 \\
+XGB & relabel consensus & 0.716 & 0.807 & +9.08 & 0.702 & 0.806 & +10.34 \\
+XGB & relabel full & 0.716 & 0.809 & +9.31 & 0.698 & 0.805 & +10.65 \\
+\midrule
+SSL & baseline & 0.719 & 0.766 & +4.70 & 0.741 & 0.793 & +5.18 \\
+SSL & filter & 0.754 & 0.827 & +7.25 & 0.761 & 0.836 & +7.51 \\
+SSL & reweight exp-30 & 0.717 & 0.762 & +4.58 & 0.736 & 0.785 & +4.97 \\
+SSL & relabel consensus & 0.758 & 0.824 & +6.62 & 0.767 & 0.836 & +6.92 \\
+\midrule
+RF (Chan 2024) & baseline & 0.721 & 0.810 & +8.90 & 0.706 & 0.811 & +10.50 \\
+\midrule
+XGB (Chan 2024) & baseline & 0.672 & 0.798 & +12.60 & 0.694 & 0.805 & +11.10 \\
+\bottomrule
+\end{tabular}

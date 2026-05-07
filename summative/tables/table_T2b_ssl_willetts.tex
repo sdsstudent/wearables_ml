@@ -1,0 +1,12 @@
+\begin{tabular}{llllll}
+\toprule
+Clf & Arm & Balanced acc. [95\% CI] & $\Delta$ bacc (pp) & Macro $F_1$ [95\% CI] & $\Delta$ $F_1$ (pp) \\
+\midrule
+SSL & baseline & 0.690 [0.680, 0.704] & --- & 0.689 [0.668, 0.704] & --- \\
+SSL & reweight exp-30 & 0.685 [0.674, 0.697] & -0.47 [-1.15, +0.07] & 0.694 [0.676, 0.710] & +0.57 [-0.24, +1.35] \\
+SSL & reweight exp-300 & 0.676 [0.661, 0.691] & -1.40 [-2.11, -0.56] ^ & 0.685 [0.667, 0.702] & -0.39 [-1.20, +0.58] \\
+SSL & filter & 0.679 [0.666, 0.693] & -1.10 [-2.00, -0.14] ^ & 0.695 [0.677, 0.712] & +0.65 [-0.23, +1.69] \\
+SSL & relabel consensus & 0.701 [0.689, 0.712] & +1.13 [+0.41, +2.08] * & 0.696 [0.672, 0.717] & +0.72 [-0.35, +1.58] \\
+\bottomrule
+\multicolumn{6}{l}{\footnotesize{* = $\Delta$ CI excludes zero (gain);\hspace{1ex}\^{} = CI excludes zero (regression).}} \\
+\end{tabular}
