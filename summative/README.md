@@ -158,17 +158,6 @@ summative/
 | Fig 6 — age-band gain    | `03_figures.ipynb`                 | `figures/fig6_age_band_gain.pdf`            |
 | Fig 7 — HMM composition  | `03_figures.ipynb`                 | `figures/fig7_hmm_composition.pdf`          |
 
----
-
-## 6. AI declaration
-
-*(placeholder — complete before submission per course template)*
-
-The author used an AI coding assistant (Claude Code / Anthropic Claude
-Opus) during development for: exploratory code generation of pipeline
-scaffolding (`baseline_rf_oof.py`, `run_cleanlab.py`,
-`bootstrap_eval.py`), LaTeX table templating, and literature-finding
-queries. All experimental design decisions, choice of metrics,
 mechanistic interpretations, and paper-writing were carried out by the
 author. All generated code was reviewed, edited, and tested before
 inclusion.
