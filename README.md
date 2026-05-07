@@ -1,4 +1,4 @@
-# Code appendix — Structured Label Noise in CAPTURE-24
+# Structured Label Noise in CAPTURE-24
 
 Code accompanying the AML summative paper. Submitted as the code appendix.
 
